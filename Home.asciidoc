@@ -38,37 +38,41 @@ Bir sorun yaşarsanız, benimle iletişim kurmaktan çekinmeyin:
 
 ---------------------------------------------------------------------------------------------------------------------------------------------------------
 
+---
+This program, commonly used in schools, does not work on the latest versions of Windows 11. The error shown in the image below is encountered. In this guide, I will share the steps I followed to solve this issue. Most programs like this can be made to run on Windows 11 (current latest version: 24H2) using this method.  
 
+### Steps to Fix the Issue  
 
-### This program, commonly used in schools, does not work on the latest versions of Windows 11. The error shown in the image below is encountered. In this guide, I will share the steps I followed to solve this issue. Most programs like this can be made to run on Windows 11 (current latest version: 24H2) using this method.
+1. **Analyzing the Package:**  
+   First, you need to determine how the program is packaged. In my case, it was packaged using SD 7-Zip SFX. Using 7-Zip, I extracted the package and found three files inside, which were also repackaged using SFX (likely to bypass antivirus detection).  
 
-Steps to Fix the Issue
-Analyzing the Package:
-First, you need to determine how the program is packaged. In my case, it was packaged using SD 7-Zip SFX. Using 7-Zip, I extracted the package and found three files inside, which were also repackaged using SFX (likely to bypass antivirus detection).
+2. **Inspecting the Files:**  
+   Upon examining the "About" section of these files, I noticed that their details matched the error messages shown on the screen. After modifying these files, the program began functioning as expected.  
 
-Inspecting the Files:
-Upon examining the "About" section of these files, I noticed that their details matched the error messages shown on the screen. After modifying these files, the program began functioning as expected.
+### Licensing and Copyright  
 
-Licensing and Copyright
-I fully acknowledge that this program is licensed and copyrighted. However, I felt the need to share this solution because there are institutions and individuals who rely on this software. I have no financial intentions in sharing this workaround. Before publishing this, I attempted to contact the developer via email but received no response. If requested, I will take down this solution immediately.
+I fully acknowledge that this program is licensed and copyrighted. However, I felt the need to share this solution because there are institutions and individuals who rely on this software. I have no financial intentions in sharing this workaround. Before publishing this, I attempted to contact the developer via email but received no response. If requested, I will take down this solution immediately.  
 
-Important Warnings
-Error on First Launch:
-After installation and restarting the computer, you may encounter an error upon the first launch. However, the program continues to function despite this error, so I did not spend time resolving it.
+### Important Warnings  
 
-Kernel Isolation Issues:
-On some newer computers, a security feature called "Kernel Isolation" may prevent this program from running. This can cause the system to crash with a Blue Screen of Death (BSOD) and fail to boot after installation.
+1. **Error on First Launch:**  
+   After installation and restarting the computer, you may encounter an error upon the first launch. However, the program continues to function despite this error, so I did not spend time resolving it.  
 
-Solution:
+2. **Kernel Isolation Issues:**  
+   On some newer computers, a security feature called "Kernel Isolation" may prevent this program from running. This can cause the system to crash with a Blue Screen of Death (BSOD) and fail to boot after installation.  
 
-Disable the "Kernel Isolation" feature.
-To do this:
-Open Windows Security.
-Go to Device Security > Core Isolation > Memory Integrity, and turn it off.
-Ensure this step is not skipped; otherwise, the system may enter a BSOD loop and become unusable.
+   **Solution:**  
+   - Disable the "Kernel Isolation" feature.  
+   - To do this:  
+     1. Open **Windows Security**.  
+     2. Go to **Device Security > Core Isolation > Memory Integrity**, and turn it off.  
 
-Contact
-If you encounter any issues, feel free to contact me:
+   Ensure this step is not skipped; otherwise, the system may enter a BSOD loop and become unusable.  
 
-X (Twitter): @Arda3911
-E-Mail: 39ardayilmaz@yaani.com
+### Contact  
+
+If you encounter any issues, feel free to contact me:  
+- **X (Twitter):** [@Arda3911](https://x.com/Arda3911?t=eturIOQu03lmnFN_eGhpHA&s=09)  
+- **E-Mail:** 39ardayilmaz@yaani.com  
+
+---  
