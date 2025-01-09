@@ -2,7 +2,7 @@ https://drive.google.com/open?id=1-PV1keldtWXZkcNgyJAmXOkQHKJCHtbo&usp=drive_fs
 
 Windows 11'in son sürümlerinde genellikle okullarda kullanılan bu program çalışmıyor ve aşağıdaki fotoğrafta görünen hatayı alıyorsunuz. Bu yazıda, bu sorunu çözmek için izlediğim adımları paylaşıyorum.  
 
-
+![Ekran görüntüsü 2025-01-09 095755](https://github.com/user-attachments/assets/4e3f274c-304f-47f2-8d54-e2588649178e)
 
 ### Çözüm Adımları  
 
