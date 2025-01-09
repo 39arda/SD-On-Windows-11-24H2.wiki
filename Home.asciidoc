@@ -40,7 +40,7 @@ Bir sorun yaşarsanız, benimle iletişim kurmaktan çekinmeyin:
 
 
 
-This program, commonly used in schools, does not work on the latest versions of Windows 11. The error shown in the image below is encountered. In this guide, I will share the steps I followed to solve this issue. Most programs like this can be made to run on Windows 11 (current latest version: 24H2) using this method.
+## This program, commonly used in schools, does not work on the latest versions of Windows 11. The error shown in the image below is encountered. In this guide, I will share the steps I followed to solve this issue. Most programs like this can be made to run on Windows 11 (current latest version: 24H2) using this method.
 
 Steps to Fix the Issue
 Analyzing the Package:
